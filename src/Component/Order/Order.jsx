@@ -25,7 +25,7 @@ export default function Order() {
         },
       )
       .then(function (res) {
-        window.open(res.data.session.url, "_blank");
+        window.open(res.data.session.url, "_self");
       })
       .catch(function (err) {
         console.log(err);
