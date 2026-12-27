@@ -2,6 +2,7 @@ import axios from "axios";
 import { useFormik } from "formik";
 import { useContext, useState } from "react";
 import toast from "react-hot-toast";
+import { useNavigate } from "react-router-dom";
 import { tokenContext } from "../../context/AuthContext";
 import { CartContextProvider } from "../../context/CartContext";
 
@@ -9,7 +10,7 @@ export default function Order() {
   const { cartId, resetCartItems } = useContext(CartContextProvider);
   const { token } = useContext(tokenContext);
   const [isCash, setIsCash] = useState(true);
-
+  const navigate = useNavigate();
   function checkSession(values) {
     axios
       .post(
@@ -51,6 +52,7 @@ export default function Order() {
             position: "top-center",
           });
           resetCartItems();
+          navigate("/cart");
         }
       })
       .catch(function (err) {
