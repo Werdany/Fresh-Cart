@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+.active {
+  border-bottom: 2px solid gray;
+}
+
+/* .slick-prev {
+  left: 25px;
+}
+.slick-next {
+  right: 25px;
+} */
+.home-slider .slick-dots {
+  bottom: 15px;
+}
+
+.home-slider .slick-dots li button:before {
+  color: white;
+  font-size: 10px;
+  opacity: 0.6;
+}
+
+.home-slider .slick-dots li.slick-active button:before {
+  color: #9333ea;
+  opacity: 1;
+}
+
+.home-slider .slick-prev {
+  left: 20px;
+  z-index: 10;
+}
+
+.home-slider .slick-next {
+  right: 20px;
+  z-index: 10;
+}
+
+.home-slider .slick-prev:before,
+.home-slider .slick-next:before {
+  font-size: 25px;
+  color: white;
+  opacity: 0.9;
+}
+.category-slider .slick-dots li button:before {
+  color: #9333ea;
+  font-size: 9px;
+}
+
+.category-slider .slick-dots li.slick-active button:before {
+  color: #9333ea;
+  opacity: 1;
+}
+
+.category-slider .slick-prev,
+.category-slider .slick-next {
+  z-index: 10;
+}
+
+.category-slider .slick-prev:before,
+.category-slider .slick-next:before {
+  color: #9333ea;
+  font-size: 22px;
+}
