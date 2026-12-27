@@ -13,7 +13,7 @@ export default function Order() {
   function checkSession(values) {
     axios
       .post(
-        `https://ecommerce.routemisr.com/api/v1/orders/checkout-session/${cartId}?url=http://localhost:5173`,
+        `https://ecommerce.routemisr.com/api/v1/orders/checkout-session/${cartId}?url=https://fresh-cart-mocha-sigma.vercel.app`,
         {
           shippingAddress: values,
         },
@@ -24,7 +24,7 @@ export default function Order() {
         },
       )
       .then(function (res) {
-        window.open(res.data.session.url, "_self");
+        window.open(res.data.session.url, "_blank");
       })
       .catch(function (err) {
         console.log(err);
