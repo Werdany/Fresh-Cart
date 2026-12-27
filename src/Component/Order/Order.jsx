@@ -14,7 +14,7 @@ export default function Order() {
   function checkSession(values) {
     axios
       .post(
-        `https://ecommerce.routemisr.com/api/v1/orders/checkout-session/${cartId}?url=https://fresh-cart-mocha-sigma.vercel.app/`,
+        `https://ecommerce.routemisr.com/api/v1/orders/checkout-session/${cartId}?url=https://fresh-cart-mocha-sigma.vercel.app`,
         {
           shippingAddress: values,
         },
